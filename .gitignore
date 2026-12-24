@@ -1,0 +1,47 @@
+# Quartus II build/database directories
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+.qsys_edit/
+*_sim/
+
+# Quartus generated reports and intermediate files
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.qws
+*.qdf
+*.qarlog
+*.qar
+*.sld
+*.ddb
+*.cdb
+*.hdb
+*.rdb
+*.kpt
+*.logdb
+*.qmsg
+
+# Programming files (rebuild from source)
+*.sof
+*.pof
+*.jic
+*.rbf
+
+# Simulation temp files and backups
+*.vwf.temp
+*.bak
+*.wlf
+transcript
+work/
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
